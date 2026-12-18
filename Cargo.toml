@@ -1,0 +1,10 @@
+[package]
+name = "mutmic"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rune-shell = { git = "https://github.com/anomalyco/rune", rev = "f598d114aedcc9586c495f3909b311e85f18ab26", default-features = false, features = ["desktop-shell"] }
+
+[profile.release]
+strip = true
